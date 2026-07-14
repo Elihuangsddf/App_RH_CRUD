@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">HR App</string>
+    <string name="login_title">Welcome</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="language_es">Spanish</string>
+    <string name="language_en">English</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="dashboard_positions">Positions</string>
+    <string name="dashboard_employees">Employees</string>
+    <string name="positions_title">Job Positions</string>
+    <string name="employees_title">Employee List</string>
+    <string name="error_loading">Error loading data</string>
+</resources>

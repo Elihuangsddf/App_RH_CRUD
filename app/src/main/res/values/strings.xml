@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">RH App</string>
+    <string name="login_title">Bienvenido</string>
+    <string name="login_subtitle">Inicia sesión para continuar</string>
+    <string name="username_hint">Usuario</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="login_button">Entrar</string>
+    <string name="language_es">Español</string>
+    <string name="language_en">Inglés</string>
+    <string name="dashboard_title">Menú Principal</string>
+    <string name="dashboard_positions">Puestos</string>
+    <string name="dashboard_employees">Empleados</string>
+    <string name="positions_title">Puestos de Trabajo</string>
+    <string name="employees_title">Lista de Empleados</string>
+    <string name="error_loading">Error al cargar datos</string>
+</resources>
