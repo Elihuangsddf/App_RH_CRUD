@@ -70,3 +70,37 @@ Si tienes alguna pregunta, feedback o propuesta, puedes escribirme:
 
 - **Correo:** elihuangper@gmail.com
 - **LinkedIn:** [Elihú Neftalí Ángeles Pérez](https://www.linkedin.com/in/elihú-neftalí-ángeles-pérez-866942377)
+
+## Evidencias (UI)
+
+A continuación se muestran capturas de las principales pantallas de la aplicación. Las imágenes están en la carpeta `Evidencias (UI)` del repositorio.
+
+- **Login (ES):** Pantalla de inicio de sesión en español con selector de idioma, campos `Usuario` y `Contraseña`, y botón `Entrar`.
+
+	![Login_ES](Evidencias%20%28UI%29/Login_ES.png)
+
+- **Login (EN):** Pantalla de inicio de sesión en inglés con layout y controles equivalentes.
+
+	![Login_EN](Evidencias%20%28UI%29/Login_EN.png)
+
+- **Menú Principal / Dashboard:** Vista principal con módulos (`Puestos`, `Empleados`) accesibles mediante tarjetas.
+
+	![Dashboard](Evidencias%20%28UI%29/Dashboard.png)
+
+- **Lista de Empleados:** Listado de empleados con tarjetas que muestran nombre, correo, puesto y acciones de editar/eliminar. Botón flotante para agregar nuevo empleado.
+
+	![Empleados](Evidencias%20%28UI%29/Empleados.png)
+
+- **Agregar Empleado:** Formulario para registrar un nuevo empleado (Nombre, Apellido, Correo electrónico, Puesto asignado).
+
+	![Add_Empleado](Evidencias%20%28UI%29/Add_Empleado.png)
+
+- **Lista de Puestos:** Listado de puestos con tarjetas que muestran nombre, descripción, etiqueta de departamento y acciones.
+
+	![Puestos](Evidencias%20%28UI%29/Puestos.png)
+
+- **Agregar Puesto:** Formulario para crear un nuevo puesto (Nombre del Puesto, Departamento, Descripción opcional).
+
+	![Add_Puesto](Evidencias%20%28UI%29/Add_Puesto.png)
+
+Si deseas, puedo optimizar las miniaturas, añadir subtítulos con anotaciones o generar una galería separada en HTML para presentar estas evidencias de forma más visual.
