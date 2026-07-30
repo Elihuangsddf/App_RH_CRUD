@@ -103,4 +103,4 @@ A continuación se muestran capturas de las principales pantallas de la aplicaci
 
 	![Add_Puesto](Evidencias%20%28UI%29/Add_Puesto.png)
 
-Si deseas, puedo optimizar las miniaturas, añadir subtítulos con anotaciones o generar una galería separada en HTML para presentar estas evidencias de forma más visual.
+
