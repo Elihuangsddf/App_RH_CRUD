@@ -155,8 +155,7 @@ A continuación se muestran capturas de las principales pantallas de la aplicaci
 
 	![Add_Puesto](Evidencias%20%28UI%29/Add_Puesto.png)
 
-<<<<<<< HEAD
----
+
 
 ## 📸 Evidencias (UI) — Web
 
@@ -194,6 +193,3 @@ Si tienes alguna pregunta, feedback o propuesta, puedes escribirme:
 
 - **Correo:** elihuangper@gmail.com
 - **LinkedIn:** [Elihú Neftalí Ángeles Pérez](https://www.linkedin.com/in/elihú-neftalí-ángeles-pérez-866942377)
-=======
-
->>>>>>> 101bc81216099be339c0df3e597736660eefbdd8
